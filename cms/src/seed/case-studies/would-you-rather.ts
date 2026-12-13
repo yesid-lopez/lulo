@@ -3,7 +3,7 @@ import type { CaseStudySeed } from './index'
 export const slug = 'would-you-rather'
 
 export const data: CaseStudySeed = {
-  type: 'real-implementation',
+  type: 'featured-project',
   title: 'Would You Rather — iOS Party Game',
   slug,
   description:
