@@ -51,6 +51,7 @@ export const data: CaseStudySeed = {
   technologies: [{ name: 'iOS', category: 'platform' }],
   tags: [{ tag: 'Party Game' }, { tag: 'iOS App' }, { tag: 'Offline' }, { tag: 'Social' }],
   links: {
+    demo: 'https://apps.apple.com/app/would-you-rather-choice-game/id6757448801',
     website: 'https://wouldyourather.luloai.com',
   },
   status: 'published',
