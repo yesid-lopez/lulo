@@ -9,7 +9,7 @@ export const data: CaseStudySeed = {
   description:
     'A fashion AI tool that turns clothing designs into photos and videos on AI models in seconds — no photoshoot required. Built for designers testing new collections, e-commerce stores that need product imagery, and marketing teams producing campaign content. Currently open for early access through a waitlist.',
   category: 'ecommerce',
-  platform: 'web',
+  platform: 'mobile',
   keyFeatures: [
     {
       number: '01',
