@@ -16,7 +16,7 @@ export default function DerDieDasPrivacy() {
               Privacy Policy for Artikel: Der, Die, Das
             </h1>
             <p className="text-lg text-gray-600 sora-light text-center italic">
-              Last updated: 26.09.2025
+              Last updated: 23.12.2026
             </p>
           </div>
 
@@ -39,12 +39,14 @@ export default function DerDieDasPrivacy() {
                 The app is designed to help you learn German articles in a simple and structured way. To provide this experience, <strong>we do not require you to create an account</strong> and we do not collect personal information such as your name, email address, or phone number.
               </p>
               <p className="mb-4 sora-light leading-relaxed">
-                However, we may collect the following non-personal information:
+                However, the services we use for ads and purchases may collect the following information:
               </p>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
-                <li><strong>App usage data</strong>: such as number of sessions, time spent in the app, or features used (e.g. categories, favorites, search).</li>
-                <li><strong>Device information</strong>: such as device type, operating system version, and language settings.</li>
-                <li><strong>Crash and performance data</strong>: to help us improve stability and performance.</li>
+                <li><strong>Device identifiers</strong>: such as an identifier for the app on your device.</li>
+                <li><strong>Approximate location</strong>: estimated from your IP address.</li>
+                <li><strong>Usage and advertising data</strong>: such as app launches, and the ads you see or tap.</li>
+                <li><strong>Crash, performance and diagnostic data</strong></li>
+                <li><strong>Purchase history</strong>: whether you have a Pro subscription.</li>
               </ul>
             </section>
 
@@ -54,15 +56,15 @@ export default function DerDieDasPrivacy() {
             <section>
               <h2 className="text-2xl font-semibold mb-4 sora-text">2. How We Use Information</h2>
               <p className="mb-4 sora-light leading-relaxed">
-                We use the collected information to:
+                This information is used to:
               </p>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
-                <li>Improve the learning experience and app performance</li>
-                <li>Identify and fix technical issues</li>
-                <li>Understand how the app is used so we can make it better</li>
+                <li>Show ads in the free version, and measure how they perform</li>
+                <li>Prevent fraud, and find and fix technical issues</li>
+                <li>Unlock Pro and restore your purchases</li>
               </ul>
               <p className="mb-4 sora-light leading-relaxed">
-                We do not sell or share your data with third parties for advertising purposes.
+                The free version shows ads from Google AdMob. To do this, Google and its advertising partners receive the device, location, usage and diagnostic data listed above, and may use it to personalize ads where you allow it. Pro has no ads.
               </p>
             </section>
 
@@ -72,14 +74,15 @@ export default function DerDieDasPrivacy() {
             <section>
               <h2 className="text-2xl font-semibold mb-4 sora-text">3. Third-Party Services</h2>
               <p className="mb-4 sora-light leading-relaxed">
-                To support the app, we may use trusted third-party services such as:
+                The app uses these services:
               </p>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
-                <li><strong>Analytics providers</strong> (e.g. Apple App Store analytics)</li>
-                <li><strong>Crash reporting tools</strong> (to help fix bugs and improve stability)</li>
+                <li><strong>Google AdMob</strong>: ads and ad consent. See <a href="https://policies.google.com/technologies/partner-sites" className="underline" target="_blank" rel="noopener noreferrer">how Google uses data from apps</a> and the <a href="https://policies.google.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+                <li><strong>RevenueCat</strong>: subscriptions. See the <a href="https://www.revenuecat.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
+                <li><strong>Apple</strong>: payments, and app statistics if you share them with developers in your device settings. See the <a href="https://www.apple.com/legal/privacy/" className="underline" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.</li>
               </ul>
               <p className="mb-4 sora-light leading-relaxed">
-                These providers may collect anonymized, non-personal data as described in their own privacy policies.
+                These services handle data as described in their own privacy policies.
               </p>
             </section>
 
@@ -89,7 +92,7 @@ export default function DerDieDasPrivacy() {
             <section>
               <h2 className="text-2xl font-semibold mb-4 sora-text">4. Data Storage & Security</h2>
               <p className="mb-4 sora-light leading-relaxed">
-                All collected data is either stored locally on your device.
+                Your favorites, lists, added words and learning progress are stored on your device. Text and photos you import are read on your device and are not sent to us. The data used for ads and purchases is handled by the services in section 3.
               </p>
             </section>
 
@@ -99,9 +102,9 @@ export default function DerDieDasPrivacy() {
             <section>
               <h2 className="text-2xl font-semibold mb-4 sora-text">5. Data Retention</h2>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
-                <li>All app-related data (such as favorites or learning progress) is stored <strong>only on your device</strong>.</li>
-                <li>You can delete this data anytime directly via your device.</li>
-                <li>Nothing is stored or backed up online.</li>
+                <li>We do not keep your favorites, lists or learning progress on our servers.</li>
+                <li>You can delete this data anytime by deleting the app from your device.</li>
+                <li>Google, RevenueCat and Apple keep the data they receive for as long as their own policies say.</li>
               </ul>
             </section>
 
@@ -111,7 +114,7 @@ export default function DerDieDasPrivacy() {
             <section>
               <h2 className="text-2xl font-semibold mb-4 sora-text">6. International Users</h2>
               <p className="mb-4 sora-light leading-relaxed">
-                Because no personal data leaves your device, <strong>international data transfer laws (such as GDPR or CCPA) do not apply</strong>. Your data remains solely within your local jurisdiction.
+                Google, RevenueCat and Apple may process data outside your country, including in the United States. Where the law requires it, such as in the European Economic Area, the UK and Switzerland, the app asks for your consent before showing ads.
               </p>
             </section>
 
@@ -136,7 +139,7 @@ export default function DerDieDasPrivacy() {
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
                 <li>Access the data collected about you</li>
                 <li>Request correction or deletion of your data</li>
-                <li>Opt out of analytics collection (you can do this by adjusting your device settings)</li>
+                <li>Change your ad consent in the app, in Settings &gt; Ad Privacy, where this applies</li>
               </ul>
             </section>
 
