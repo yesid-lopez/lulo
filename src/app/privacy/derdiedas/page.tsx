@@ -16,7 +16,7 @@ export default function DerDieDasPrivacy() {
               Privacy Policy for Artikel: Der, Die, Das
             </h1>
             <p className="text-lg text-gray-600 sora-light text-center italic">
-              Last updated: 23.12.2026
+              Last updated: 30.12.2026
             </p>
           </div>
 
@@ -26,7 +26,7 @@ export default function DerDieDasPrivacy() {
             {/* Introduction */}
             <section>
               <p className="mb-4 sora-light leading-relaxed">
-                Thank you for using <strong>Artikel: Der, Die, Das</strong>. Your privacy is very important to us. This policy explains what information we collect, how we use it, and your rights regarding your data.
+                Thank you for using <strong>Artikel: Der, Die, Das</strong>. This policy covers the iOS and Android versions of the app. This policy explains what information we collect, how we use it, and your rights regarding your data.
               </p>
             </section>
 
@@ -39,10 +39,10 @@ export default function DerDieDasPrivacy() {
                 The app is designed to help you learn German articles in a simple and structured way. To provide this experience, <strong>we do not require you to create an account</strong> and we do not collect personal information such as your name, email address, or phone number.
               </p>
               <p className="mb-4 sora-light leading-relaxed">
-                However, the services we use for ads and purchases may collect the following information:
+                However, the services we use for ads, purchases and text recognition may collect the following information:
               </p>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
-                <li><strong>Device identifiers</strong>: such as an identifier for the app on your device.</li>
+                <li><strong>Device identifiers</strong>: such as an app installation ID or, where available, an advertising ID.</li>
                 <li><strong>Approximate location</strong>: estimated from your IP address.</li>
                 <li><strong>Usage and advertising data</strong>: such as app launches, and the ads you see or tap.</li>
                 <li><strong>Crash, performance and diagnostic data</strong></li>
@@ -77,9 +77,11 @@ export default function DerDieDasPrivacy() {
                 The app uses these services:
               </p>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
-                <li><strong>Google AdMob</strong>: ads and ad consent. See <a href="https://policies.google.com/technologies/partner-sites" className="underline" target="_blank" rel="noopener noreferrer">how Google uses data from apps</a> and the <a href="https://policies.google.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
-                <li><strong>RevenueCat</strong>: subscriptions. See the <a href="https://www.revenuecat.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
-                <li><strong>Apple</strong>: payments, and app statistics if you share them with developers in your device settings. See the <a href="https://www.apple.com/legal/privacy/" className="underline" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.</li>
+                <li><strong>Google AdMob</strong>: ads and measurement. On Android, Google’s User Messaging Platform manages ad consent where required. See <a href="https://policies.google.com/technologies/partner-sites" className="underline" target="_blank" rel="noopener noreferrer">how Google uses data from apps</a> and the <a href="https://policies.google.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</li>
+                <li><strong>Google Play</strong> (Android): processes payments and manages subscriptions under the Google Privacy Policy linked above.</li>
+                <li><strong>Google ML Kit</strong> (Android): scans documents and recognizes text on your device. Google receives usage and performance metrics, not the images or recognized text, through these APIs. See the <a href="https://developers.google.com/ml-kit/terms" className="underline" target="_blank" rel="noopener noreferrer">ML Kit Terms</a>.</li>
+                <li><strong>RevenueCat</strong>: uses an app user ID and purchase records to verify subscriptions and restore Pro access. See the <a href="https://www.revenuecat.com/privacy" className="underline" target="_blank" rel="noopener noreferrer">RevenueCat Privacy Policy</a>.</li>
+                <li><strong>Apple</strong> (iOS): payments, and app statistics if you share them with developers in your device settings. See the <a href="https://www.apple.com/legal/privacy/" className="underline" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.</li>
               </ul>
               <p className="mb-4 sora-light leading-relaxed">
                 These services handle data as described in their own privacy policies.
@@ -103,7 +105,7 @@ export default function DerDieDasPrivacy() {
               <h2 className="text-2xl font-semibold mb-4 sora-text">5. Data Retention</h2>
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
                 <li>We do not keep your favorites, lists or learning progress on our servers.</li>
-                <li>You can delete this data anytime by deleting the app from your device.</li>
+                <li>Uninstalling the app removes its local data. Depending on your Android settings, device backups may retain and restore app data. You can manage backups in your device settings.</li>
                 <li>Google, RevenueCat and Apple keep the data they receive for as long as their own policies say.</li>
               </ul>
             </section>
@@ -139,7 +141,7 @@ export default function DerDieDasPrivacy() {
               <ul className="list-disc list-inside mb-4 sora-light space-y-1 ml-4">
                 <li>Access the data collected about you</li>
                 <li>Request correction or deletion of your data</li>
-                <li>Change your ad consent in the app, in Settings &gt; Ad Privacy, where this applies</li>
+                <li>Change your ad consent in the app, in Settings where this option is available</li>
               </ul>
             </section>
 
